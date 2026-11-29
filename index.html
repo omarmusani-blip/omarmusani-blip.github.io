@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Omar Musani: mechanical engineering portfolio</title>
+<meta name="description" content="Omar Musani, mechanical engineering student at the University of Bath. Structures and mechanical design on student rocket, race bike and Formula Student teams.">
+<meta name="theme-color" content="#244855">
+<meta name="robots" content="noindex, nofollow">
+<meta name="author" content="Omar Musani">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Omar Musani: mechanical engineering portfolio">
+<meta property="og:description" content="Mechanical engineering student at the University of Bath. Structures and mechanical design on student rocket, race bike and Formula Student teams.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23244855'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23E64833'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..800;1,6..72,400..800&display=swap" rel="stylesheet">
+<style>
+:root { --teal: #244855; --deep: #1B3944; --red: #E64833; --sun: #F08A45; --sage: #90AEAD; --cream: #FBE9D0; --ink: #10242B; --line: rgba(251, 233, 208, 0.26); }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+body { margin: 0; background: var(--teal); color: var(--cream); font-family: 'Newsreader', 'Times New Roman', Times, serif; font-optical-sizing: auto; font-size: 19px; line-height: 1.56; -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+p, h1, h2, h3, h4, figure, dl, dd { margin: 0; }
+h1, h2, h3 { font-weight: 700; letter-spacing: -0.022em; line-height: 0.96; text-wrap: balance; }
+p, dd, li { text-wrap: pretty; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--cream); outline-offset: 3px; }
+.wrap { max-width: 1180px; margin: 0 auto; padding-left: clamp(18px, 4vw, 40px); padding-right: clamp(18px, 4vw, 40px); }
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 12px; top: 12px; z-index: 30; background: var(--cream); color: var(--ink); padding: 10px 16px; border-radius: 999px; }
+
+.top { position: sticky; top: 0; z-index: 20; background: var(--teal); border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 60px; }
+.top .name { text-decoration: none; font-weight: 700; font-size: 23px; letter-spacing: -0.015em; }
+.top nav { display: flex; gap: clamp(16px, 3vw, 32px); }
+.top nav a { text-decoration: none; font-weight: 500; font-size: 18px; padding: 15px 0 12px; border-bottom: 2px solid transparent; }
+.top nav a:hover, .top nav a.on { border-bottom-color: var(--sun); }
+
+.cover { position: relative; overflow: hidden; }
+.cover .wrap { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr); gap: clamp(24px, 4vw, 56px); align-items: center; padding-top: clamp(36px, 5.4vw, 76px); padding-bottom: clamp(40px, 5.6vw, 80px); }
+.tagline { font-style: italic; font-size: clamp(19px, 1.7vw, 23px); text-wrap: balance; }
+.cover h1 { font-size: clamp(84px, 11.6vw, 168px); line-height: 0.86; letter-spacing: -0.03em; margin-top: 18px; }
+.lead { font-size: clamp(20px, 1.9vw, 25px); line-height: 1.36; max-width: 24em; margin-top: 26px; }
+.cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border: 1.5px solid var(--cream); border-radius: 999px; background: var(--cream); color: var(--ink); font-weight: 600; font-size: 18px; text-decoration: none; transition: background 0.15s, color 0.15s, transform 0.15s; }
+.btn.ghost { background: transparent; color: var(--cream); }
+.btn:hover { transform: translateY(-2px); }
+.btn.ghost:hover { background: var(--cream); color: var(--ink); }
+.pic { position: relative; width: 100%; max-width: 500px; justify-self: end; }
+.pic img { position: relative; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 6px; }
+.orb { position: absolute; width: 112%; aspect-ratio: 1; left: 22%; top: -11%; border-radius: 50%; background: radial-gradient(circle at 34% 40%, #F7B56A 0%, #F08A45 30%, #E64833 60%, #D5333F 86%); filter: blur(22px); animation: rise 1.5s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+@keyframes rise { from { opacity: 0; transform: translateY(80px) scale(0.9); } to { opacity: 1; transform: none; } }
+
+.facts { background: var(--deep); }
+.facts dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0 28px; padding-top: 8px; padding-bottom: 14px; }
+.facts div { padding: 14px 0 8px; }
+.facts dt { font-style: italic; font-size: 17px; color: var(--sage); }
+.facts dd { margin-top: 2px; font-weight: 600; line-height: 1.28; }
+
+section, footer { padding: clamp(52px, 6.8vw, 96px) 0; }
+h2 { font-size: clamp(56px, 7.6vw, 108px); margin-bottom: clamp(26px, 3.4vw, 44px); }
+
+.about { background: var(--sage); color: var(--ink); }
+.about :focus-visible { outline-color: var(--ink); }
+.about .cols { display: grid; grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr); gap: clamp(28px, 5vw, 68px); align-items: center; }
+.big { font-size: clamp(26px, 3vw, 40px); line-height: 1.18; font-weight: 500; letter-spacing: -0.012em; }
+.rows div:last-child { border-bottom: 1px solid rgba(16, 36, 43, 0.32); }
+.rows div { display: grid; grid-template-columns: 10em minmax(0, 1fr); gap: 2px 20px; padding: 14px 0; border-top: 1px solid rgba(16, 36, 43, 0.32); }
+.rows dt { font-style: italic; }
+.pics { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.pics img { width: 100%; border-radius: 6px; object-fit: cover; }
+.pics .p { aspect-ratio: 3 / 4; }
+.pics .w { grid-column: 1 / -1; aspect-ratio: 16 / 9; }
+
+.feature { display: grid; grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr); gap: clamp(28px, 4.5vw, 60px); align-items: start; }
+.feature h3 { font-size: clamp(34px, 4vw, 52px); }
+.meta { font-style: italic; margin-top: 10px; }
+.nb { white-space: nowrap; }
+.feature h4, .row h4 { margin: 26px 0 8px; font-size: 20px; font-weight: 700; line-height: 1.2; }
+.feature ul, .row ul { margin: 0; padding-left: 1.1em; display: grid; gap: 7px; }
+.feature li::marker, .row li::marker { color: var(--sun); }
+.content h4:first-child, .content > div > h4:first-child { margin-top: 0; }
+.content p + ul, .content p + p, .content > div > p + p, .story p + p { margin-top: 12px; }
+.story { margin-top: 12px; }
+.steps { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 9px; }
+.steps li { display: grid; grid-template-columns: 46px minmax(0, 1fr) auto; align-items: center; gap: 14px; font-size: 17px; line-height: 1.3; }
+.steps li::before { content: ""; height: 10px; border-radius: 999px; background: var(--sun); }
+.steps li.todo::before { background: transparent; border: 1.5px dashed var(--cream); }
+.steps b { font-weight: 600; }
+.steps span { font-style: italic; }
+.note { margin-top: 18px; font-size: 17px; font-style: italic; }
+.one { margin-top: 14px; font-size: 20px; line-height: 1.4; }
+.feature .punch { list-style: none; margin: 22px 0 0; padding: 0; gap: 0; }
+.punch li { padding: 13px 0 14px; border-top: 1px solid var(--line); }
+.punch li:last-child { border-bottom: 1px solid var(--line); }
+.punch b { display: block; font-size: clamp(36px, 3.7vw, 48px); font-weight: 700; line-height: 1; letter-spacing: -0.02em; color: var(--sun); }
+.punch span { display: block; margin-top: 6px; font-size: 18px; line-height: 1.35; }
+.feature + .feature { margin-top: clamp(48px, 6vw, 84px); padding-top: clamp(40px, 5vw, 68px); border-top: 1px solid var(--line); }
+.stage .main, .stage .thumbs button { background: var(--deep); }
+.stage .main img { aspect-ratio: 3 / 2; object-fit: contain; }
+.stage .thumbs img { aspect-ratio: 3 / 2; object-fit: cover; }
+
+.tabs { display: inline-flex; gap: 4px; padding: 4px; border: 1.5px solid var(--line); border-radius: 999px; margin-bottom: 14px; }
+.tabs button { min-height: 42px; padding: 0 20px; border: 0; border-radius: 999px; background: transparent; font-weight: 600; font-size: 17.5px; cursor: pointer; transition: background 0.15s, color 0.15s; }
+.tabs button:hover { background: rgba(251, 233, 208, 0.14); }
+.tabs button[aria-selected="true"] { background: var(--cream); color: var(--ink); }
+.zoom { display: block; width: 100%; padding: 0; border: 0; border-radius: 6px; overflow: hidden; background: #fff; cursor: zoom-in; transition: transform 0.15s; }
+.zoom:hover { transform: translateY(-3px); }
+.zoom img { width: 100%; }
+.main img { aspect-ratio: 2 / 1; object-fit: cover; }
+.cap { margin-top: 12px; min-height: 1.6em; font-style: italic; font-size: 17px; }
+.thumbs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin-top: 8px; }
+.thumbs button { padding: 0; border: 0; border-radius: 5px; overflow: hidden; background: #fff; cursor: pointer; opacity: 0.78; transition: opacity 0.15s, transform 0.15s; }
+.thumbs button:hover { opacity: 1; transform: translateY(-2px); }
+.thumbs button[aria-pressed="true"] { opacity: 1; box-shadow: 0 0 0 3px var(--sun); }
+.thumbs img { width: 100%; aspect-ratio: 2 / 1; object-fit: cover; }
+
+.list { margin-top: clamp(48px, 6.4vw, 88px); }
+.row { display: grid; grid-template-columns: minmax(0, 0.36fr) minmax(0, 0.64fr); gap: 16px clamp(28px, 4.5vw, 60px); align-items: start; padding: clamp(26px, 3.2vw, 42px) 0; border-top: 1px solid var(--line); }
+.row h3 { font-size: clamp(27px, 2.8vw, 37px); line-height: 1.02; }
+.status { display: inline-block; margin-top: 14px; padding: 1px 13px 2px; border: 1.5px solid var(--cream); border-radius: 999px; font-size: 16px; font-weight: 600; line-height: 1.45; }
+.status.won { background: var(--cream); color: var(--ink); }
+.content.shot { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: clamp(20px, 3vw, 40px); align-items: start; }
+.strip { grid-column: 1 / -1; display: grid; grid-template-columns: 0.9fr 1.3fr 1.42fr; gap: 12px; margin-top: 8px; }
+.strip .zoom img { height: 100%; object-fit: cover; }
+.strip.four { grid-template-columns: 1.5fr 1.5fr 0.8fr 0.8fr; }
+.clip video { display: block; width: 100%; height: auto; border-radius: 6px; background: #0C1D23; }
+.shots { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.shots .wide { grid-column: 1 / -1; }
+.shots .wide img { max-height: 320px; object-fit: cover; }
+.shots .zoom:not(.wide) img { aspect-ratio: 1.414 / 1; object-fit: cover; }
+
+.more { border-top: 1px solid var(--line); }
+.more summary { display: grid; grid-template-columns: minmax(0, 0.36fr) minmax(0, 0.64fr); gap: 8px clamp(28px, 4.5vw, 60px); align-items: center; padding: clamp(24px, 3vw, 38px) 0; cursor: pointer; list-style: none; }
+.more summary::-webkit-details-marker { display: none; }
+.more summary h3 { font-size: clamp(27px, 2.8vw, 37px); line-height: 1.02; }
+.more .hint { display: flex; align-items: center; justify-content: space-between; gap: 16px; font-style: italic; }
+.plus { position: relative; flex: none; width: 44px; height: 44px; border: 1.5px solid var(--cream); border-radius: 50%; transition: background 0.15s; }
+.plus::before, .plus::after { content: ""; position: absolute; left: 50%; top: 50%; width: 16px; height: 2px; margin: -1px 0 0 -8px; background: var(--cream); transition: transform 0.2s; }
+.plus::after { transform: rotate(90deg); }
+.more[open] .plus::after { transform: rotate(0deg); }
+.more summary:hover .plus { background: rgba(251, 233, 208, 0.16); }
+.row.sub h4.t { margin: 0; font-size: clamp(23px, 2.2vw, 29px); font-weight: 700; letter-spacing: -0.02em; line-height: 1.05; }
+
+footer { background: var(--red); }
+footer :focus-visible { outline-color: var(--ink); }
+footer h2 { color: var(--ink); margin-bottom: clamp(14px, 2vw, 24px); }
+.reach { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 6px clamp(16px, 2.6vw, 36px); align-items: baseline; }
+.reach span, .reach a { font-weight: 700; font-size: clamp(27px, 4.4vw, 58px); line-height: 1.12; letter-spacing: -0.02em; }
+.reach span { color: var(--ink); }
+.reach a { text-decoration: none; overflow-wrap: anywhere; }
+.reach a:hover { text-decoration: underline; text-decoration-thickness: 0.06em; text-underline-offset: 0.12em; }
+footer .btn:hover { background: var(--ink); border-color: var(--ink); color: var(--cream); }
+
+dialog { border: 0; padding: 0; background: transparent; color: var(--cream); width: 96vw; max-width: min(96vw, 1500px); }
+dialog::backdrop { background: rgba(9, 24, 30, 0.95); }
+.lb { display: grid; gap: 12px; }
+.lb img { width: auto; max-width: 100%; max-height: 78vh; margin: 0 auto; border-radius: 6px; }
+.lb .bar { display: flex; align-items: center; gap: 10px; }
+.lb p { flex: 1; font-style: italic; font-size: 18px; }
+.lb button, .lb a { display: inline-flex; align-items: center; justify-content: center; min-width: 48px; min-height: 48px; padding: 0 18px; border: 1.5px solid var(--cream); border-radius: 999px; background: transparent; font-weight: 600; text-decoration: none; cursor: pointer; }
+.lb button:hover, .lb a:hover { background: var(--cream); color: var(--ink); }
+
+@media (max-width: 1040px) {
+  .content.shot { grid-template-columns: minmax(0, 1fr); }
+  .content.shot > .zoom, .content.shot .clip, .content.shot .shots { max-width: 260px; }
+}
+@media (max-width: 860px) {
+  .cover .wrap, .about .cols, .feature, .row { grid-template-columns: minmax(0, 1fr); }
+  .pic { justify-self: start; max-width: 440px; margin-top: 30px; }
+  .pics { max-width: 440px; }
+  .rows div { grid-template-columns: minmax(0, 1fr); }
+  .strip { grid-template-columns: minmax(0, 1fr); }
+  .strip .zoom img { height: auto; }
+  .strip.four { grid-template-columns: 1fr 1fr; }
+  .strip.four .zoom:nth-child(-n+2) { grid-column: 1 / -1; }
+  .more summary { grid-template-columns: minmax(0, 1fr); }
+  .reach { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .reach a { margin-bottom: 12px; }
+  .lb .bar { flex-wrap: wrap; }
+  .lb p { flex: 1 1 100%; order: -1; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }
+</style>
+<noscript><style>.panel[hidden] { display: block !important; margin-top: 28px; } .tabs { display: none; }</style></noscript>
+</head>
+<body>
+<a class="skip" href="#work">Skip to the work</a>
+<header class="top"><div class="wrap">
+  <a class="name" href="#top">Omar Musani</a>
+  <nav aria-label="Sections"><a href="#about">About</a><a href="#work">Work</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="top">
+<div class="cover"><div class="wrap">
+  <div>
+    <p class="tagline">Mechanical engineering student, University of Bath</p>
+    <h1>Omar<br>Musani</h1>
+    <p class="lead">Interested in the gap between a part that works on paper and one that can actually be built. I design and analyze structures on student teams building a rocket, an electric race bike and a Formula Student car.</p>
+    <p class="cta"><a class="btn" href="#work">See the work</a><a class="btn ghost" href="Omar_Musani_Resume.pdf">Resume (PDF)</a><a class="btn ghost" href="#contact">Contact me</a><a class="btn ghost" href="https://www.linkedin.com/in/omar-musani2026">LinkedIn</a></p>
+  </div>
+  <div class="pic">
+    <div class="orb" aria-hidden="true"></div>
+    <img src="img/flight-deck.jpg" width="1120" height="1400" alt="Omar in the left seat of an airliner flight deck, turning to the camera">
+  </div>
+</div></div>
+<div class="facts"><dl class="wrap">
+  <div><dt>Degree</dt><dd>BEng Mechanical Engineering, with placement year</dd></div>
+  <div><dt>Year</dt><dd>2 of 4, graduating June 2029</dd></div>
+  <div><dt>Looking for</dt><dd>Summer 2027 internship in the US, available from June 2027</dd></div>
+  <div><dt>Can extend</dt><dd>Into a co-op through to September 2028, as my degree includes a year in industry</dd></div>
+  <div><dt>Citizenship</dt><dd>US</dd></div>
+</dl></div>
+
+<section id="about" class="about"><div class="wrap">
+  <h2>About</h2>
+  <div class="cols">
+    <div class="pics">
+      <img class="p" src="img/car.jpg" width="900" height="1200" alt="Omar sitting in the Team Bath Racing Electric car in the team's workshop" loading="lazy">
+      <img class="p" src="img/portrait.jpg" width="900" height="1200" alt="Omar in a suit and tie on a terrace at sunset" loading="lazy">
+      <img class="w" src="img/climbing.jpg" width="1280" height="720" alt="Omar bouldering on an overhanging wall" loading="lazy">
+    </div>
+    <dl class="rows">
+      <div><dt>Teams</dt><dd>Team Bath Zero, Bath Rocket Team and Team Bath Racing Electric.</dd></div>
+      <div><dt>Tools</dt><dd>ANSYS Mechanical, ANSYS ACP (learning), Inventor, Fusion 360 including generative design, Autodesk Vault.</dd></div>
+      <div><dt>Outside engineering</dt><dd>Bath Debate Society. Mechanical Engineering football. Rock climbing.</dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <h2>Work</h2>
+
+  <article class="feature" id="triple-clamp">
+    <div>
+      <h3>Triple clamp</h3>
+      <p class="meta">Team Bath Zero, Chassis Team. October 2025 to now.</p>
+      <p class="one">Generative design in Fusion 360, reshaped to print without supports, then checked in ANSYS Mechanical.</p>
+      <ul class="punch">
+        <li><b>3</b><span>load cases: emergency braking, cornering, straight line</span></li>
+        <li><b>60°</b><span>from the build plate at minimum, so it prints without supports</span></li>
+        <li><b>Ti-6Al-4V</b><span>final parts sent to GKN Aerospace to print</span></li>
+      </ul>
+      <p class="note">A teammate and I worked on the bottom and top clamps. Not printed or tested yet.</p>
+    </div>
+    <div class="gallery">
+      <div class="tabs" role="tablist" aria-label="Which clamp">
+        <button type="button" role="tab" id="tab-bot" aria-controls="panel-bot" aria-selected="true">Bottom clamp</button>
+        <button type="button" role="tab" id="tab-top" aria-controls="panel-top" aria-selected="false" tabindex="-1">Top clamp</button>
+      </div>
+      <div class="panel" data-set="clamp-bot" role="tabpanel" id="panel-bot" aria-labelledby="tab-bot">
+        <figure>
+          <button class="zoom main" type="button" aria-label="Enlarge the image"><img src="img/clamp-bot-1.jpg" width="1600" height="800" alt="Bottom clamp, CAD, three-quarter view" loading="lazy"></button>
+          <figcaption class="cap">Three-quarter view.</figcaption>
+        </figure>
+        <div class="thumbs" role="group" aria-label="Bottom clamp images">
+          <button type="button" aria-pressed="true" data-g="clamp-bot" data-src="img/clamp-bot-1.jpg" data-cap="Three-quarter view."><img src="img/clamp-bot-1.jpg" width="1600" height="800" alt="Bottom clamp, CAD, three-quarter view" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-g="clamp-bot" data-src="img/clamp-bot-2.jpg" data-cap="From above."><img src="img/clamp-bot-2.jpg" width="1600" height="800" alt="Bottom clamp, CAD, from above" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-g="clamp-bot" data-src="img/clamp-bot-3.jpg" data-cap="The webs between the clamps being reshaped as T-spline surfaces."><img src="img/clamp-bot-3.jpg" width="1330" height="665" alt="T-spline surfaces of the webs between the clamps being edited" loading="lazy"></button>
+        </div>
+      </div>
+      <div class="panel" data-set="clamp-top" role="tabpanel" id="panel-top" aria-labelledby="tab-top" hidden>
+        <figure>
+          <button class="zoom main" type="button" aria-label="Enlarge the image"><img src="img/clamp-top-1.jpg" width="1600" height="800" alt="Top clamp, CAD, three-quarter view" loading="lazy"></button>
+          <figcaption class="cap">The top clamp. Three-quarter view.</figcaption>
+        </figure>
+        <div class="thumbs" role="group" aria-label="Top clamp images">
+          <button type="button" aria-pressed="true" data-g="clamp-top" data-src="img/clamp-top-1.jpg" data-cap="The top clamp. Three-quarter view."><img src="img/clamp-top-1.jpg" width="1600" height="800" alt="Top clamp, CAD, three-quarter view" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-g="clamp-top" data-src="img/clamp-top-2.jpg" data-cap="The top clamp. From above."><img src="img/clamp-top-2.jpg" width="1600" height="800" alt="Top clamp, CAD, from above" loading="lazy"></button>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="feature" id="launcher">
+    <div>
+      <h3>Ping pong ball launcher</h3>
+      <p class="meta">Coursework. January to October 2026.</p>
+      <p class="one">A flywheel launcher with crank-slider targeting.</p>
+      <ul class="punch">
+        <li><b>Sole</b><span>CAD designer</span></li>
+        <li><b>3</b><span>ways the parts were made from my drawings: laser-cut, 3D-printed, CNC-machined</span></li>
+        <li><b>ISO GPS</b><span>GD&amp;T on the drawings: datums, perpendicularity, concentricity</span></li>
+      </ul>
+    </div>
+    <div class="gallery">
+      <div class="panel stage" data-set="launcher">
+        <figure>
+          <button class="zoom main" type="button" aria-label="Enlarge the image"><img src="img/launcher-built.jpg" width="1220" height="1304" alt="The built launcher on a workbench: laser-cut plates on steel rods, a black printed hopper and flywheel housing, and clear acrylic gears" loading="lazy"></button>
+          <figcaption class="cap">The launcher, built.</figcaption>
+        </figure>
+        <div class="thumbs" role="group" aria-label="Launcher images">
+          <button type="button" aria-pressed="true" data-g="launcher" data-src="img/launcher-built.jpg" data-cap="The launcher, built."><img src="img/launcher-built.jpg" width="1220" height="1304" alt="The built launcher on a workbench: laser-cut plates on steel rods, a black printed hopper and flywheel housing, and clear acrylic gears" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-g="launcher" data-src="img/launcher.jpg" data-cap="The launcher, CAD."><img src="img/launcher.jpg" width="1095" height="1282" alt="See-through CAD view of the ping pong ball launcher" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-g="launcher" data-src="img/launcher-team.jpg" data-cap="The team at the bench."><img src="img/launcher-team.jpg" width="1000" height="1333" alt="Three teammates at a workbench, one holding a cordless drill" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-g="launcher" data-src="img/launcher-drawing-1.png" data-cap="Assembly drawing, with parts list."><img src="img/launcher-drawing-1.png" width="1471" height="1042" alt="Assembly drawing of the launcher with numbered balloons and a parts list" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-g="launcher" data-src="img/launcher-drawing-2.png" data-cap="Sub-assembly drawing, with parts list."><img src="img/launcher-drawing-2.png" width="1410" height="1000" alt="Sub-assembly drawing of the launcher with numbered balloons and a parts list" loading="lazy"></button>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="feature" id="shaft">
+    <div>
+      <h3>Shaft design</h3>
+      <p class="meta">Coursework. Group of four. In progress.</p>
+      <p class="one">A snowmobile track drive shaft. I did the CAD and the technical drawings, with GD&amp;T.</p>
+
+    </div>
+    <div class="gallery">
+      <div class="panel stage" data-set="shaft">
+        <figure>
+          <button class="zoom main" type="button" aria-label="Enlarge the image"><img src="img/shaft.jpg" width="879" height="534" alt="Render of a drive shaft carrying two track sprockets, with a belt drive to a smaller pulley" loading="lazy"></button>
+          <figcaption class="cap">The shaft assembly, rendered.</figcaption>
+        </figure>
+        <div class="thumbs" role="group" aria-label="Shaft images">
+          <button type="button" aria-pressed="true" data-g="shaft" data-src="img/shaft.jpg" data-cap="The shaft assembly, rendered."><img src="img/shaft.jpg" width="879" height="534" alt="Render of a drive shaft carrying two track sprockets, with a belt drive to a smaller pulley" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-g="shaft" data-src="img/shaft-drawing-1.png" data-cap="Assembly drawing."><img src="img/shaft-drawing-1.png" width="2649" height="1872" alt="Assembly drawing of the snowmobile track drive shaft" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-g="shaft" data-src="img/shaft-drawing-2.png" data-cap="Shaft drawing, with GD&amp;T."><img src="img/shaft-drawing-2.png" width="2573" height="1820" alt="Detail drawing of the drive shaft with dimensions and tolerances" loading="lazy"></button>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="feature" id="swimwear">
+    <div>
+      <h3>Neurodivergent swimwear</h3>
+      <p class="meta">BAE Systems Design-athon. February 2026.</p>
+      <p class="one">Compression fabric and vibration feedback, with a drowning-detection sensor that triggers inflation only when needed.</p>
+      <ul class="punch">
+        <li><b>1st</b><span>of 20 teams</span></li>
+        <li><b>24</b><span>hours to design it in CAD and pitch it</span></li>
+        <li><b>3</b><span>of us on the team</span></li>
+      </ul>
+    </div>
+    <div class="gallery">
+      <div class="panel stage" data-set="bae">
+        <figure>
+          <button class="zoom main" type="button" aria-label="Enlarge the image"><img src="img/bae-render.jpg" width="946" height="614" alt="Render of a navy and white long-sleeved top, front and back" loading="lazy"></button>
+          <figcaption class="cap">Render, front and back.</figcaption>
+        </figure>
+        <div class="thumbs" role="group" aria-label="Swimwear images">
+          <button type="button" aria-pressed="true" data-g="bae" data-src="img/bae-render.jpg" data-cap="Render, front and back."><img src="img/bae-render.jpg" width="946" height="614" alt="Render of a navy and white long-sleeved top, front and back" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-g="bae" data-src="img/bae-model.jpg" data-cap="The garment modeled in 3D, front and back."><img src="img/bae-model.jpg" width="731" height="671" alt="Gray 3D model of a long-sleeved top, front and back" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-g="bae" data-src="img/bae-app.jpg" data-cap="App screens from our slides."><img src="img/bae-app.jpg" width="1413" height="827" alt="Slide titled Neuroswim App showing three phone screens" loading="lazy"></button>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="feature" id="acceler8">
+    <div>
+      <h3>Student startup accelerator</h3>
+      <p class="meta">Acceler8, Program Coordinator. August 2026 to now.</p>
+      <p class="one">I wrote the program plan, from launch to Demo Day, and coordinate the sub-teams, sponsors and events.</p>
+      <ul class="punch">
+        <li><b>8</b><span>weeks, run by Bath Entrepreneurs</span></li>
+        <li><b>£10M</b><span>raised by alumni</span></li>
+        <li><b>2</b><span>alumni accepted to Y Combinator</span></li>
+      </ul>
+    </div>
+    <div class="gallery">
+      <div class="panel stage" data-set="acc">
+        <figure>
+          <button class="zoom main" type="button" aria-label="Enlarge the image"><img src="img/acceler8-1.jpg" width="1600" height="1066" alt="Four people seated in front of an Acceler8 banner that reads From Idea to MVP" loading="lazy"></button>
+          <figcaption class="cap">An Acceler8 session.</figcaption>
+        </figure>
+        <div class="thumbs" role="group" aria-label="Acceler8 images">
+          <button type="button" aria-pressed="true" data-g="acc" data-src="img/acceler8-1.jpg" data-cap="An Acceler8 session."><img src="img/acceler8-1.jpg" width="1600" height="1066" alt="Four people seated in front of an Acceler8 banner that reads From Idea to MVP" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-g="acc" data-src="img/acceler8-2.jpg" data-cap="The room during a session."><img src="img/acceler8-2.jpg" width="1600" height="1066" alt="Two lectern monitors showing the Acceler8 logo, with the audience out of focus behind" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-g="acc" data-src="img/acceler8-3.jpg" data-cap="A founder's satellite hardware from the program. Not my design."><img src="img/acceler8-3.jpg" width="1000" height="1250" alt="A hand holding a yellow 3D-printed plate embossed STAR and Acceler8, screwed to a black printed part" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-g="acc" data-src="img/acceler8-4.jpg" data-cap="A founder's satellite hardware from the program. Not my design."><img src="img/acceler8-4.jpg" width="800" height="1000" alt="A hand holding a yellow printed panel embossed CubeNode, on black printed brackets" loading="lazy"></button>
+        </div>
+      </div>
+    </div>
+  </article>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p class="reach">
+    <span>Email</span><a href="mailto:om772@bath.ac.uk">om772@bath.ac.uk</a>
+    <span>WhatsApp</span><a href="https://wa.me/13179930973">+1 317 993-0973</a>
+  </p>
+  <p class="cta"><a class="btn" href="Omar_Musani_Resume.pdf">Resume (PDF)</a><a class="btn" href="https://www.linkedin.com/in/omar-musani2026">LinkedIn</a><a class="btn" href="https://github.com/omarmusani-blip">GitHub</a></p>
+</div></footer>
+
+<dialog id="lb" aria-label="Image viewer"><div class="lb">
+  <img id="lb-img" src="" alt="">
+  <div class="bar"><button type="button" id="lb-prev" aria-label="Previous image">&lsaquo;</button><p id="lb-cap"></p><button type="button" id="lb-next" aria-label="Next image">&rsaquo;</button><a id="lb-full" href="#" target="_blank" rel="noopener">Full size</a><button type="button" id="lb-close">Close</button></div>
+</div></dialog>
+
+<script>
+(function () {
+  function $(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+  var all = $('[data-g]'), groups = {}, sets = {};
+  all.forEach(function (b) { (groups[b.dataset.g] = groups[b.dataset.g] || []).push(b); });
+  var lb = document.getElementById('lb'), lbImg = document.getElementById('lb-img'), lbCap = document.getElementById('lb-cap');
+  var prev = document.getElementById('lb-prev'), next = document.getElementById('lb-next');
+  var g = null, cur = 0;
+
+  /* a set is a gallery with its own large image: thumbnails swap it, the large image opens the viewer */
+  $('.panel').forEach(function (p) {
+    var name = p.dataset.set, s = { main: p.querySelector('.main img'), cap: p.querySelector('.cap'), at: 0 };
+    sets[name] = s;
+    p.querySelector('.main').addEventListener('click', function () { open(name, s.at); });
+  });
+  function setAt(name, i) {
+    var s = sets[name], b = groups[name][i];
+    s.at = i;
+    groups[name].forEach(function (t, k) { t.setAttribute('aria-pressed', k === i ? 'true' : 'false'); });
+    s.main.src = b.dataset.src; s.main.alt = b.querySelector('img').alt; s.cap.textContent = b.dataset.cap;
+  }
+  function paint() {
+    var b = groups[g][cur];
+    lbImg.src = b.dataset.src; lbImg.alt = b.querySelector('img').alt; lbCap.textContent = b.dataset.cap;
+    document.getElementById('lb-full').href = b.dataset.src;
+    var many = groups[g].length > 1; prev.hidden = !many; next.hidden = !many;
+    if (sets[g]) setAt(g, cur);
+  }
+  function open(name, i) { g = name; cur = i; paint(); if (lb.showModal) lb.showModal(); }
+  function step(d) { var n = groups[g].length; cur = (cur + d + n) % n; paint(); }
+  all.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var name = b.dataset.g, i = groups[name].indexOf(b);
+      if (sets[name]) setAt(name, i); else open(name, i);
+    });
+  });
+  prev.addEventListener('click', function () { step(-1); });
+  next.addEventListener('click', function () { step(1); });
+  document.getElementById('lb-close').addEventListener('click', function () { lb.close(); });
+  lb.addEventListener('click', function (e) { if (e.target === lb) lb.close(); });
+  lb.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); });
+
+  var tabs = $('[role="tab"]');
+  function pick(t, focus) {
+    tabs.forEach(function (x) {
+      var on = x === t;
+      x.setAttribute('aria-selected', on ? 'true' : 'false'); x.tabIndex = on ? 0 : -1;
+      document.getElementById(x.getAttribute('aria-controls')).hidden = !on;
+    });
+    if (focus) t.focus();
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { pick(t); });
+    t.addEventListener('keydown', function (e) {
+      var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (d) { e.preventDefault(); pick(tabs[(i + d + tabs.length) % tabs.length], true); }
+    });
+  });
+
+  var links = $('.top nav a');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id); }); });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    ['about', 'work', 'contact'].forEach(function (id) { io.observe(document.getElementById(id)); });
+  }
+})();
+</script>
+</body>
+</html>
